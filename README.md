@@ -7,12 +7,12 @@ I'm a software developer with a passion for building robust backend systems, exp
 
 ### 🔭 Ongoing Projects
 
-* **🦊 [Phoxy.dev](https://phoxy.dev):** An intelligent, AI-powered B2B2C route planning SaaS. It uses a **RAG (Retrieval-Augmented Generation)** pipeline to combine real-time partner data (hotels, campsites, attractions, activities, prices) with LLMs to generate hallucination-free, bookable travel itineraries. Built with NestJS, PostGIS, and Mapbox.
-* **🏕️ [PathToWild](http://pathtowild.com):** A specialized camping application focused on discovering and sharing "Vahşi kamp alanı" (wild camping areas) and hidden nature spots. Now evolving into a platform powered by the Phoxy route engine.
-* **[EasyAdb](https://github.com/CanDgrmc/EasyAdb):** A TypeScript library I'm building that provides a clean, easy-to-use API for interacting with Android devices via the Android Debug Bridge (ADB). It handles connection management and automatic setup.
-* **[doctreen](https://github.com/CanDgrmc/doctreen):** A powerful documentation generator for Node.js APIs. Unlike traditional middlewares, it scans your codebase, introspects routes, and automatically generates comprehensive documentation in a static format. It supports JSDoc parsing and provides a zero-config way to keep your API docs perfectly synced with your code.
-* **Dumbable:** An AI-based text simplifier project with a web UI and a Chrome extension designed to make reading complex or academic texts easier for everyone.
-* **Personal Data Aggregator:** A Palantir-inspired personal project focused on bringing disparate data sources (CCTV, flight data, satellite imagery) together for visualization and insights.
+* **📘 [DocTreen](https://github.com/CanDgrmc/doctreen):** A code-first API documentation and contract-testing toolkit for Node.js. One Zod schema per route gives you interactive docs, an OpenAPI 3.1 spec, runtime validation and runnable integration tests, plus drift detection against real traffic. Supports Express, Fastify, Hono, Koa and NestJS, with [Python](https://github.com/CanDgrmc/doctreen-py) and [PHP](https://github.com/CanDgrmc/doctreen-php) versions. [Docs](https://doctreen.dev) · [Live demo](https://demo.doctreen.dev/docs) · [npm](https://www.npmjs.com/package/doctreen)
+* **☁️ [DocTreen Cloud](https://cloud.doctreen.dev):** Hosted contract monitoring for DocTreen users. It ties each schema drift to the release that introduced it, without payload values leaving the customer's application.
+* **🍽️ MekkanOs:** A multi-tenant restaurant management platform covering POS, kitchen display, QR ordering, inventory and purchasing. Built as a TypeScript monorepo with Node.js, Next.js and PostgreSQL row-level security, plus a Windows print agent for local receipt and kitchen printers.
+* **📅 VremoApp:** An appointment booking app for solo professionals and small businesses, designed to stay simple and commission-free. Built with TypeScript, Node.js, Next.js and PostgreSQL.
+* **🔳 QR Transfer:** A TypeScript library for sending files between devices offline through animated QR codes. Currently at the proof-of-concept stage.
+* **🤖 [EasyAdb](https://github.com/CanDgrmc/EasyAdb):** A TypeScript library that provides a clean, easy-to-use API for interacting with Android devices via the Android Debug Bridge (ADB). It handles connection management and automatic setup.
 
 ### 🖥️ Infrastructure & Deployments
 
